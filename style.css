@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-image: 
+     linear-gradient(rgba(0, 0, 0, 0.658)),
+     url("/image/godlike_palm_glowing_orb_landscape_217dbf03.png");
+     background-position: center;
+     background-size: cover;
+     backdrop-filter: blur(0px);
+}
+form{
+    width: 100%;
+    max-width: 300px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.055);
+
+}
+#De{
+    color: white;
+}
+p {
+    display: flex;
+    /* flex-direction: column; */
+    align-items:center;
+    justify-content: center;
+    color: white;
+    gap: 4px;
+    margin: 7px;
+
+}
+form input{
+    padding: 8px 14px;
+    font-size: 16px;
+    color: black;
+    outline: none; 
+    border: none;
+    border-radius: 1px;
+    margin: 5px; display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    width: 250px;
+}
+form input::placeholder{
+    color: rgba(52, 58, 52, 0.87);
+}
+.forget {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items:left;
+    justify-content: left;
+    border-radius: 1px;
+    text-decoration: none ;
+}
+.S {
+    background-color: rgb(115, 191, 235);
+    outline-width: 6cm;
+    color: white;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+    width: 250px;
+    height: 40px;
+    border-radius: 1px;
+    border: none;
+}
+.S:hover{
+    background: rgb(40, 6, 80);
+}
+
+.fb {
+    background-color: rgb(109, 109, 245);
+    color: white;
+    width: 125px;
+    height: 30px;
+border: none;
+}
+.In {
+    background-color: rgb(209, 27, 88);
+    color: white;
+    width: 125px;
+    height: 30px;
+    border: none;
+}
+.r{
+    color: rgb(49, 49, 212);
+    text-decoration: none ;
+}
+.In:hover{
+    background: rgb(82, 18, 18);
+}
+.fb:hover{
+    background: rgb(40, 20, 63);
+}
